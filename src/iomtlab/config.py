@@ -29,7 +29,7 @@ TUG_RESULTS_DIR = Path(os.environ.get("IOMTLAB_TUG_DIR",
                                       REPO_ROOT / "data" / "tug-results"))
 
 # --- signal pipeline --------------------------------------------------------
-TARGET_HZ = 50.0
+TARGET_HZ = 350.0
 WINDOW_SIZE = 100  # 2 s
 WINDOW_SHIFT = 50  # 50 % overlap
 
