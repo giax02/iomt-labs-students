@@ -60,8 +60,8 @@ SUBJECT_ORIENTATIONS = {}   # not reported by MotionSense
 # --- dataset description ----------------------------------------------------
 # spec._tug() builds the active DatasetSpec from the constants above and below.
 # A fork on another dataset changes them here only.
-DATASET_NAME = "motionsense"
-DATASET_SOURCE = "Malekzadeh et al., IoTDI 2019; github.com/mmalekzadeh/motion-sense, licenza MIT"
+DATASET_NAME = "UAV-FD"
+DATASET_SOURCE = "Baldini et al., ICUAS 2023; https://zenodo.org/records/7648996, Licenza CC BY 4.0"
 DEVICE = "iphone"                                   # default key of FULL_SCALE
 # key of FULL_SCALE[DEVICE] for each channel
 CHANNEL_SCALE = ["acc", "acc", "acc", "gyro", "gyro", "gyro"]
