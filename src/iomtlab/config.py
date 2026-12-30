@@ -77,9 +77,16 @@ SAMPLE_BITS = 16
 TRIADS = [(0, 1, 2), (3, 4, 5)]
 TRIAD_NAMES = ["a", "w"]
 CLASS_SHORT = ["no fault", "5%", "10%"]
-SPECTRAL_BANDS = [(0, 25), (25, 50), (50, 75), (75, 100), (100, 125), (125, 150), (150, 175)]
-# --- where every value of the dataset comes from ------------------------------
-# One entry per constant: its source, or "assumption: ..." and where it is checked (check_fork).
+SPECTRAL_BANDS = [
+    (0, 5), (5, 10), (10, 15), (15, 20), (20, 25),
+    (25, 30), (30, 35), (35, 40), (40, 45), (45, 50),
+    (50, 55), (55, 60), (60, 65), (65, 70), (70, 75),
+    (75, 80), (80, 85), (85, 90), (90, 95), (95, 100),
+    (100, 105), (105, 110), (110, 115), (115, 120), (120, 125),
+    (125, 130), (130, 135), (135, 140), (140, 145), (145, 150),
+    (150, 155), (155, 160), (160, 165), (165, 170), (170, 175),
+] # 5 Hz bands as in Pose et al. 2025
+
 # --- where every value of the dataset comes from ------------------------------
 # One entry per constant: its source, or "assumption: ..." and where it is checked (check_fork).
 CONFIG_SOURCES = {
