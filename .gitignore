@@ -16,3 +16,6 @@ projects/*/work/
 data/motionsense/
 .DS_Store
 dataset/
+# Script matlab per analizzare i dati e creare i .csv
+Scripts/*.m
+Scripts/*.asv
