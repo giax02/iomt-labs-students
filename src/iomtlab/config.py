@@ -77,7 +77,7 @@ SAMPLE_BITS = 16
 TRIADS = [(0, 1, 2), (3, 4, 5)]
 TRIAD_NAMES = ["a", "w"]
 CLASS_SHORT = ["no fault", "5%", "10%"]
-SPECTRAL_BANDS = [(0.0, 5.0), (5.0, 80.0), (80.0, 120.0), (120.0, 175.0)]
+SPECTRAL_BANDS = [(0, 25), (25, 50), (50, 75), (75, 100), (100, 125), (125, 150), (150, 175)]
 # --- where every value of the dataset comes from ------------------------------
 # One entry per constant: its source, or "assumption: ..." and where it is checked (check_fork).
 # --- where every value of the dataset comes from ------------------------------
